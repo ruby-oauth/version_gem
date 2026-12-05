@@ -1,11 +1,5 @@
 {
-  "README.md:2320148556": [
-    [315, 1, 29, "Lint/MisplacedMagicComment: The `frozen_string_literal` magic comment is ignored after any code.", 92395550]
-  ],
-  "gemfiles/modular/style_local.gemfile:3040474808": [
-    [71, 27, 2, "Lint/Syntax: unexpected token error\n(Using Ruby 2.2 parser; configure using `TargetRubyVersion` parameter, under `AllCops`)", 5858765],
-    [74, 21, 2, "Lint/Syntax: unexpected token kDO_BLOCK\n(Using Ruby 2.2 parser; configure using `TargetRubyVersion` parameter, under `AllCops`)", 5860750],
-    [77, 1, 6, "Lint/Syntax: unexpected token kRESCUE\n(Using Ruby 2.2 parser; configure using `TargetRubyVersion` parameter, under `AllCops`)", 2123792210],
-    [80, 1, 3, "Lint/Syntax: unexpected token kEND\n(Using Ruby 2.2 parser; configure using `TargetRubyVersion` parameter, under `AllCops`)", 193405706]
+  "README.md:4125764998": [
+    [242, 1, 29, "Lint/MisplacedMagicComment: The `frozen_string_literal` magic comment is ignored after any code.", 92395550]
   ]
 }

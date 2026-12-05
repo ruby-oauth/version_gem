@@ -22,25 +22,47 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/prepare: updated 20 project files since the last release:
-  - configuration (1)
-  - dependencies (19)
-
-- [kc] kettle-jem/template: updated 41 project files since the last release:
+- [kc] kettle-jem/template: updated 71 project files since the last release:
   - code and tests (2)
-  - dependencies (3)
-  - documentation (1)
-  - other (5)
-  - workflows (30)
+  - configuration (2)
+  - dependencies (21)
+  - documentation (3)
+  - other (12)
+  - workflows (31)
+
+- kettle-jem-template-20261203-002 - Updated `CODE_OF_CONDUCT.md` and README
+  badges from Contributor Covenant 2.1 to Contributor Covenant 3.0.
+- kettle-jem-template-20261203-003 - Moved README Corporate Sponsorship
+  into its own un-gated `## 🏢 Corporate Sponsorship` section so non-MIT
+  projects also display corporate sponsor cards.
+- kettle-jem-template-20261203-004 - Development Gemfiles now pass
+  `relative_paths: true` to `nomono` (`>= 1.1.20`) so sibling `Gemfile.lock`
+  PATH remotes stay relative and checkout-independent.
+- kettle-jem-template-20261203-006 - Trimmed generated `AGENTS.md` to ~4k
+  characters by removing duplicate sections, a hardcoded local path, and
+  IDE-specific tool names.
+- kettle-jem-template-20261203-007 - Split non-Linux CI lanes (macOS and
+  Windows) out of `.github/workflows/current.yml` into `.github/workflows/platforms.yml`
+  (with `fail-fast: false` and `Jitujoshi71/soft-fail`) so macOS runner starvation does not turn the Current MRI badge red.
+- kettle-jem-template-20261204-001 - Documented the `autoload` library-loading
+  convention and the `kettle-jem`-managed `version.rb` `require_relative` exception in `AGENTS.md`.
+- kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
+  guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
 ### Deprecated
 
 ### Removed
 
+- kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
+  and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
+  Vulnerability Reporting.
+
 ### Fixed
 
 - `_to_a` now memoizes the split version string, so `VERSION` is split once instead of on every component lookup
 - `pre` now caches a `nil` pre-release, so versions without a suffix no longer re-run the lookup on every call
+
+- kettle-jem-template-20261204-003 - Replaced safe navigation (`spec&.version`) in `gemfiles/modular/style_local.gemfile` with Ruby 2.0-compatible guard clauses so RuboCop-LTS no longer reports `Lint/Syntax` errors on projects targeting Ruby < 2.3.
 
 ### Security
 
