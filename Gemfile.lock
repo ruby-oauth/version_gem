@@ -171,6 +171,8 @@ GEM
       ruby-progressbar (~> 1.13)
       tty-progressbar (~> 0.18)
       version_gem (~> 1.1, >= 1.1.17)
+    kettle-drift (1.0.25)
+      version_gem (~> 1.1, >= 1.1.17)
     kettle-family (1.3.79)
       ast-crispr (>= 7.1.11, < 9)
       ast-crispr-ruby-prism (>= 7.1.10, < 9)
@@ -235,6 +237,10 @@ GEM
       simplecov-console (~> 0.9, >= 0.9.5)
       simplecov-rcov (~> 0.3, >= 0.3.7)
       simplecov_lcov_formatter (~> 0.9, >= 0.9.0)
+      version_gem (~> 1.1, >= 1.1.17)
+    kettle-sponsors (2.0.5)
+      ast-crispr (>= 7.1.22, < 9)
+      ast-crispr-markdown-markly (>= 7.1.22, < 9)
       version_gem (~> 1.1, >= 1.1.17)
     kettle-test (2.0.35)
       appraisal2 (~> 3.0, >= 3.0.6)
@@ -643,8 +649,11 @@ DEPENDENCIES
   irb (~> 1.17)
   kettle-changelog (~> 1.0, >= 1.0.29)
   kettle-dev (~> 3.1, >= 3.1.48)
+  kettle-drift (~> 1.0, >= 1.0.25)
   kettle-family (~> 1.3, >= 1.3.79)
+  kettle-jem (~> 8.0, >= 8.0.4)
   kettle-soup-cover (~> 3.0, >= 3.0.22)
+  kettle-sponsors (~> 2.0, >= 2.0.5)
   kettle-test (~> 2.0, >= 2.0.35)
   kramdown (~> 2.6, >= 2.6.1)
   kramdown-parser-gfm (~> 1.1)
@@ -666,6 +675,7 @@ DEPENDENCIES
   standard (~> 1.57, >= 1.57.0)
   stone_checksums (~> 1.0, >= 1.0.13)
   stringio (>= 3.2.0)
+  tree_sitter_language_pack (>= 1.16.2, < 3)
   turbo_tests2 (~> 4.0, >= 4.0.4)
   version_gem!
   webrick (~> 1.9)
@@ -734,12 +744,14 @@ CHECKSUMS
   kettle-changelog (1.0.29) sha256=3e2674abf362d907bd7d29bbfaadbb95fbe117c5a2b32d5bad1a2aa1518c6230
   kettle-deps-floor (0.1.9) sha256=96921ebbceb66a698a161087769b9ed53a8be633a18635789f08644ec93d9f14
   kettle-dev (3.1.48) sha256=4afcd329149565c045e41fe888939adff6531088fa4830eb54ba5aafb852fece
+  kettle-drift (1.0.25)
   kettle-family (1.3.79) sha256=4330ee48a0124f8e1a86a4735b6fe3500e9f90cbf05109ef2b430de09d0bf77c
   kettle-gha-pins (0.3.26) sha256=a4e41f9674580f83519960ed5cbb0064c6eb1b15db5f18741ea1cf2c928f96e9
   kettle-jem (8.0.4) sha256=e39bd9ba6d8174fc67e86865a9ef725081b214985f0028b8e5a03db801c1be79
   kettle-ndjson (0.1.30) sha256=b8506bb953f78241e94024c2d9bf0619825bafcee0df9327e3ec2a00f8cc13ec
   kettle-rb (0.1.27) sha256=ece769d60820b417d6ad1b6c502cfdd076030ca6eca1d4a80c5b51a60c74d745
   kettle-soup-cover (3.0.22) sha256=7d61a85948de27c6abacbfcb3249da5d7df85d0651119555361dcdf6ee5a0887
+  kettle-sponsors (2.0.5)
   kettle-test (2.0.35) sha256=a24067f8b388a7e9a2b4d21850654f8127c5549a53d2ab38ae3f1659ced0303f
   kettle-wash (0.1.20) sha256=a18cf3544df26ab1e852c18986e1c919ddc0daf081a0f6e3f08d66e4e9d8c0c0
   kramdown (2.6.1) sha256=fbef3479b69c875aacb118dde77a40d6cc3a91e2c1d505a4c3f3f9e92d142641
