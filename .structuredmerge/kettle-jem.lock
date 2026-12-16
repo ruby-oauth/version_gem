@@ -75,6 +75,7 @@ template_state:
     - gemfiles/modular/x_std_libs.gemfile
     - gemfiles/modular/x_std_libs/r2.3/libs.gemfile
     - mise.toml
+    - sig/version_gem.rbs
     - version_gem.gemspec
   config_defaults:
     patterns:
