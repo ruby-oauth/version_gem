@@ -10,6 +10,16 @@ module VersionGem
       self::VERSION
     end
 
+    # A Gem::Version for this version string
+    #
+    # Useful when you need to compare versions or pass a Gem::Version instance
+    # to APIs that expect it. This is equivalent to `Gem::Version.new(to_s)`.
+    #
+    # @return [Gem::Version]
+    def gem_version
+      @gem_version ||= ::Gem::Version.new(to_s)
+    end
+
     # The major version
     #
     # @return [Integer]

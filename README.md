@@ -215,6 +215,7 @@ MyLib::Version.patch # => 0
 MyLib::Version.pre # => ""
 MyLib::Version.to_a # => [0, 1, 0]
 MyLib::Version.to_h # => { major: 0, minor: 1, patch: 0, pre: "" }
+MyLib::Version.gem_version # => Gem::Version.new("0.1.0")
 ```
 
 ### Side benefit #1
@@ -327,6 +328,7 @@ MyLib::Version.patch # => 8
 MyLib::Version.pre # => ""
 MyLib::Version.to_a # => [1, 24, 3, 8]
 MyLib::Version.to_h # => { epoch: 1, major: 24, minor: 3, patch: 8, pre: "" }
+MyLib::Version.gem_version # => Gem::Version.new("1024.3.8")
 ```
 
 ### Usage with Zeitwerk

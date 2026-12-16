@@ -47,5 +47,10 @@ RSpec.describe(VersionGem::Epoch) do
     it "returns an Array" do
       expect(epoch_test.to_a).to(eq([3, 12, 34, 56, "pre-78"]))
     end
+
+    it "returns a Gem::Version via gem_version" do
+      expect(epoch_test.gem_version).to(eq(Gem::Version.new(epoch_test.to_s)))
+      expect(epoch_test.gem_version).to(be_a(Gem::Version))
+    end
   end
 end

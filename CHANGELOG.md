@@ -18,6 +18,7 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ## [Unreleased]
 ### Added
+- New `gem_version` method on `VersionGem::Api` that returns `Gem::Version.new(to_s)` (@pboling)
 - re-templated gem using kettle-dev
   - new binstubs for changelog, readme, commit message, & release management
   - new CI workflows
