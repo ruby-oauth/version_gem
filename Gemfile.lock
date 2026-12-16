@@ -17,8 +17,8 @@ GEM
   specs:
     addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
-    anonymous_loader (0.1.5)
-      version_gem (~> 1.1, >= 1.1.17)
+    anonymous_loader (0.1.6)
+      version_gem (~> 1.1, >= 1.1.18)
     ansi (1.6.1)
       logger
     appraisal2 (3.2.9)
@@ -525,7 +525,7 @@ GEM
       version_gem (~> 1.1, >= 1.1.15)
     stone_checksums (1.0.13)
       version_gem (~> 1.1, >= 1.1.17)
-    stringio (3.2.1)
+    stringio (3.2.2)
     strings-ansi (0.2.0)
     strscan (3.2.0)
     structuredmerge-core (0.5.0)
@@ -681,7 +681,7 @@ DEPENDENCIES
 
 CHECKSUMS
   addressable (2.10.0) sha256=5e13b9c001adf01dd65ad6e0d2a91d2bc07885c0ff2b83f48cbcd95e08d9de62
-  anonymous_loader (0.1.5) sha256=c96a4a1b5f49f320037fae63e931ac15b3823686e4f0ee6f24f75a0ade4227cb
+  anonymous_loader (0.1.6) sha256=488e71cc493bdd0e931379c2ec3e1d0d7e5bf0f7901a8f58504cef29136aabad
   ansi (1.6.1) sha256=0465a830a375a15f513096d7bbc1ff9fd49e5db94b6c598e5c25e63d1f3e55a9
   appraisal2 (3.2.9) sha256=0d4605c24cd9e5a85a44dcc8d8a156285578a8347cca42fe1132743be48e573b
   appraisal2-rubocop (1.0.8) sha256=17fe50a2469b5be11014c6fd773b8da163fc97ac7a72fa642c6c2da0a0500825
@@ -845,7 +845,7 @@ CHECKSUMS
   standard-rspec (0.5.1) sha256=94c6a0c94f6d303867df5cc403a0d4994cf0d72973e86c0a0c82e3b89843989a
   standard-rubocop-lts (2.0.15) sha256=d5a521a2f6fb78a7a8e784c739bb6b73654682045a00a2043c65cc4d13aed777
   stone_checksums (1.0.13) sha256=d8f8ea6527b10ca2daa7dd0f8da4f805a7596b77169e9060eb77821a518728aa
-  stringio (3.2.1) sha256=17054ab1d455bb13c07c4cc7af0b71ceb849fe589320faf5cf5f3a2bc9a928aa
+  stringio (3.2.2) sha256=19ce388e43850eb4b346472acaa6c273913329216e3f2c971cb832a618aef9e8
   strings-ansi (0.2.0) sha256=90262d760ea4a94cc2ae8d58205277a343409c288cbe7c29416b1826bd511c88
   strscan (3.2.0) sha256=602853681e6952472a74f79f3d50cdaac7dc23bdf658587d9505b8130af2f114
   structuredmerge-core (0.5.0) sha256=1728d65b0202cb89f545c2b58ce12f6e48aaa8d6c4738d1ad9af4333d83ed9ef
