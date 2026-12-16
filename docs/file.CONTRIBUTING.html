@@ -1,18 +1,31 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
     <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
 <title>
   File: CONTRIBUTING
   
     &mdash; Documentation by YARD 0.9.44
   
 </title>
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem("theme");
+      if (t === "light" || t === "dark") {
+        document.documentElement.setAttribute("data-theme", t);
+      }
+    } catch (e) {}
+  })();
+</script>
 
   <link rel="stylesheet" href="css/style.css" type="text/css">
 
   <link rel="stylesheet" href="css/common.css" type="text/css">
+
+  <link rel="stylesheet" href="css/yard_galtzo.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "CONTRIBUTING";
@@ -24,26 +37,88 @@
 
   <script type="text/javascript" charset="utf-8" src="js/app.js"></script>
 
+  <script type="text/javascript" charset="utf-8" src="js/yard_galtzo.js"></script>
+
 
   </head>
-  <body>
+  <body class="yard-galtzo-page">
     <div id="main_progress" aria-hidden="true"></div>
 
-    <div class="nav_wrap">
-      <iframe id="nav" src="file_list.html?1"></iframe>
-      <div id="resizer"></div>
-    </div>
+    <header class="yard-galtzo-header" role="banner">
+  <div class="yard-galtzo-header-bar">
+    <a class="yard-galtzo-wordmark" href="https://galtzo.com">
+      <span class="yard-galtzo-wordmark-mark" aria-hidden="true">G</span>
+      <span>Galtzo FLOSS</span>
+    </a>
 
-    <div id="main" tabindex="-1">
-      <div id="header">
-        <div id="menu">
+    <button type="button" class="yard-galtzo-menu-toggle" aria-expanded="false" aria-controls="yard-galtzo-menu" aria-label="Menu">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="yard-galtzo-icon-open" d="M4 7h16M4 12h16M4 17h16"/><path class="yard-galtzo-icon-close" d="M6 6l12 12M18 6L6 18"/></g></svg>
+    </button>
+
+    <div class="yard-galtzo-menu" id="yard-galtzo-menu">
+      <nav class="yard-galtzo-nav" aria-label="Galtzo navigation">
+        
+          <a
+            href="https://galtzo.com"
+            class=""
+            
+          >Galtzo</a>
+        
+          <a
+            href="index.html"
+            class="is-active"
+            aria-current="page"
+          >Docs</a>
+        
+          <a
+            href="https://github.com/galtzo-floss"
+            class=""
+            
+          >GitHub</a>
+        
+          <a
+            href="https://rubygems.org/profiles/pboling"
+            class=""
+            
+          >RubyGems</a>
+        
+          <a
+            href="https://discord.gg/3qme4XHNKN"
+            class=""
+            
+          >Discord</a>
+        
+      </nav>
+
+      <div class="yard-galtzo-theme-switch" role="group" aria-label="Color theme">
+        <button type="button" class="yard-galtzo-theme-btn is-active" data-galtzo-theme-choice="system" aria-pressed="true">System</button>
+        <button type="button" class="yard-galtzo-theme-btn" data-galtzo-theme-choice="light" aria-pressed="false">Light</button>
+        <button type="button" class="yard-galtzo-theme-btn" data-galtzo-theme-choice="dark" aria-pressed="false">Dark</button>
+      </div>
+    </div>
+  </div>
+
+  
+  
+</header>
+
+
+    <div class="yard-galtzo-workspace">
+      <div class="nav_wrap">
+        <iframe id="nav" title="Documentation navigation" src="file_list.html?1"></iframe>
+        <div id="resizer"></div>
+      </div>
+
+      <div id="main" tabindex="-1">
+        <div id="header">
+          <div id="menu">
   
     <a href="_index.html">Index</a> &raquo; 
     <span class="title">File: CONTRIBUTING</span>
   
 </div>
 
-        <div id="search">
+          <div id="search">
   
     <a class="full_list_link" id="class_list_link"
         href="class_list.html">
@@ -56,10 +131,10 @@
     </a>
   
 </div>
-        <div class="clear"></div>
-      </div>
+          <div class="clear"></div>
+        </div>
 
-      <div id="content"><div id='filecontents'><h1 id="contributing">Contributing</h1>
+        <div id="content"><div id='filecontents'><h1 id="contributing">Contributing</h1>
 
 <p>Bug reports and pull requests are welcome on <a href="https://codeberg.org/ruby-oauth/version_gem">CodeBerg</a>, <a href="https://gitlab.com/ruby-oauth/version_gem">GitLab</a>, or <a href="https://github.com/ruby-oauth/version_gem">GitHub</a>.<br>
 This project should be a safe, welcoming space for collaboration, so contributors agree to adhere to<br>
@@ -87,12 +162,18 @@ This ensures that all contributions are properly licensed and attributed.</p>
   <li>Fork the repository</li>
   <li>Create your feature branch (<code>git checkout -b my-new-feature</code>)</li>
   <li>Make some fixes.</li>
-  <li>Commit your changes (<code>git commit -am 'Added some feature'</code>)</li>
+  <li>Commit your changes (<code>git commit -am 'feat(core): ✨ add feature'</code>)</li>
   <li>Push to the branch (<code>git push origin my-new-feature</code>)</li>
   <li>Make sure to add tests for it. This is important, so it doesn’t break in a future release.</li>
   <li>Create new Pull Request.</li>
   <li>Announce it in the project tag on <a href="https://www.rubyforum.org/tag/ruby-oauth">RubyForum</a> or the org channel on <a href="https://discord.gg/3qme4XHNKN">Discord</a>!</li>
 </ol>
+
+<h3 id="ai-assisted-contributions">AI-assisted contributions</h3>
+
+<p>AI-assisted PRs are welcome as long as you review the diff, run the test suite, and comply with the DCO above.<br>
+This repository ships an <code>AGENTS.md</code> with project conventions and is actively developed using <a href="https://go.cloudroom.dev/u9f53f181a">Cloudroom</a>.<br>
+If you want to try Cloudroom, signing up with <a href="https://go.cloudroom.dev/u9f53f181a">my referral link</a> supports ongoing maintenance of this project at no extra cost to you.</p>
 
 <h2 id="ruby-engine-ci-branches">Ruby engine CI branches</h2>
 
@@ -109,6 +190,19 @@ a pull request.</li>
 </ul>
 
 <p>Pushes to the default branch continue to run the configured engine workflows.</p>
+
+<h2 id="os-platform-ci-branches">OS platform CI branches</h2>
+
+<p>Pull requests run Linux workflows by default. macOS workflows are available by<br>
+branch naming convention so ordinary PRs do not spend CI time on second-tier OS<br>
+platforms.</p>
+
+<ul>
+  <li>Use a branch named <code>macos/*</code> or <code>platforms/*</code> to run macOS workflows for a<br>
+pull request.</li>
+</ul>
+
+<p>Pushes to the default branch continue to run the configured platform workflows.</p>
 
 <h2 id="executables-vs-rake-tasks">Executables vs Rake tasks</h2>
 
@@ -163,6 +257,7 @@ avoids stale generated binstubs shadowing the Reek gem executable:</p>
   <li>K_SOUP_COV_MIN_LINE: Minimum line coverage threshold (integer, e.g., 100)</li>
   <li>K_SOUP_COV_MIN_BRANCH: Minimum branch coverage threshold (integer, e.g., 100)</li>
   <li>K_SOUP_COV_MIN_HARD: Fail the run if thresholds are not met (true/false)</li>
+  <li>K_SOUP_COV_MIN_STRICT: Require 100% line, branch, and method coverage (true/false)</li>
   <li>K_SOUP_COV_MULTI_FORMATTERS: Enable multiple formatters at once (true/false)</li>
   <li>K_SOUP_COV_OPEN_BIN: Path to browser opener for HTML (empty disables auto-open)</li>
   <li>MAX_ROWS: Limit console output rows for simplecov-console (e.g., 1)<br>
@@ -188,6 +283,10 @@ Tip: When running a single spec file locally, you may want <code>K_SOUP_COV_MIN_
 </ul>
 
 <p>Git hooks and commit message helpers (exe/kettle-commit-msg)</p>
+
+<p>Start commit subjects with a Conventional Commit prefix followed by a Gitmoji,<br>
+for example <code>feat(core): ✨ add feature</code>. Emoji-first subjects remain supported.</p>
+
 <ul>
   <li>GIT_HOOK_BRANCH_VALIDATE: Branch name validation mode (e.g., <code>jira</code>) or <code>false</code> to disable</li>
   <li>GIT_HOOK_FOOTER_APPEND: Append a footer to commit messages when goalie allows (true/false)</li>
@@ -274,6 +373,8 @@ pass/fail count, failing example list, and SimpleCov coverage percentages.</p>
 
 <p>For more detailed information about using RuboCop in this project, please see the <a href="RUBOCOP.md">RUBOCOP.md</a> guide. This project uses <code>rubocop_gradual</code> instead of vanilla RuboCop, which requires specific commands for checking violations.</p>
 
+<p>Kettle Jem resets <code>.rubocop_gradual.lock</code> before its post-template autocorrect step. Template and dependency updates, including updates to the <code>rubocop-lts</code> suite, can change the applicable cops; the regenerated lock is the current work list, not a preserved baseline.</p>
+
 <h3 id="important-do-not-add-inline-rubocop-disables">Important: Do not add inline RuboCop disables</h3>
 
 <p>Never add <code># rubocop:disable ...</code> / <code># rubocop:enable ...</code> comments to code or specs (except when following the few existing <code>rubocop:disable</code> patterns for a rule already being disabled elsewhere in the code). Instead:</p>
@@ -325,62 +426,75 @@ See: <a href="https://guides.rubygems.org/security/#building-gems">RubyGems Secu
   <li>Stay awake and monitor the release process for any errors, and answer any prompts.</li>
 </ol>
 
-<h4 id="manual-process">Manual process</h4>
+<details>
+  <summary>Manual process</summary>
 
-<ol>
-  <li>Run <code>bin/setup &amp;&amp; bin/rake</code> as a “test, coverage, &amp; linting” sanity check</li>
-  <li>Update the version number in <code>version.rb</code>, and ensure <code>CHANGELOG.md</code> reflects changes</li>
-  <li>Run <code>bin/setup &amp;&amp; bin/rake</code> again as a secondary check, and to update <code>Gemfile.lock</code>
+  <ol>
+    <li>Run <code>bin/setup &amp;&amp; bin/rake</code> as a “test, coverage, &amp; linting” sanity check</li>
+    <li>Update the version number in <code>version.rb</code>, and ensure <code>CHANGELOG.md</code> reflects changes</li>
+    <li>Run <code>bin/setup &amp;&amp; bin/rake</code> again as a secondary check, and to update <code>Gemfile.lock</code>
 </li>
-  <li>Run <code>bin/rake yard</code> to regenerate the docs site using the canonical docs task</li>
-  <li>Run <code>git commit -am "🔖 Prepare release v&lt;VERSION&gt;"</code> to commit the changes</li>
-  <li>Run <code>git push</code> to trigger the final CI pipeline before release, and merge PRs
-    <ul>
-      <li>NOTE: Remember to <a href="https://github.com/ruby-oauth/version_gem/actions">check the build</a>.</li>
-    </ul>
-  </li>
-  <li>Run <code>export GIT_TRUNK_BRANCH_NAME="$(git remote show origin | grep 'HEAD branch' | cut -d ' ' -f5)" &amp;&amp; echo $GIT_TRUNK_BRANCH_NAME</code>
+    <li>Run <code>bin/rake yard</code> to regenerate the docs site using the canonical docs task</li>
+    <li>Run <code>git commit -am "🔖 Prepare release v&lt;VERSION&gt;"</code> to commit the changes</li>
+    <li>Run <code>git push</code> to trigger the final CI pipeline before release, and merge PRs
+      <ul>
+        <li>NOTE: Remember to <a href="https://github.com/ruby-oauth/version_gem/actions">check the build</a>.</li>
+      </ul>
+    </li>
+    <li>Run <code>export GIT_TRUNK_BRANCH_NAME="$(git remote show origin | grep 'HEAD branch' | cut -d ' ' -f5)" &amp;&amp; echo $GIT_TRUNK_BRANCH_NAME</code>
 </li>
-  <li>Run <code>git checkout $GIT_TRUNK_BRANCH_NAME</code>
+    <li>Run <code>git checkout $GIT_TRUNK_BRANCH_NAME</code>
 </li>
-  <li>Run <code>git pull origin $GIT_TRUNK_BRANCH_NAME</code> to ensure latest trunk code</li>
-  <li>Optional for older Bundler (&lt; 2.7.0): Set <code>SOURCE_DATE_EPOCH</code> so <code>rake build</code> and <code>rake release</code> use the same timestamp and generate the same checksums
-    <ul>
-      <li>If your Bundler is &gt;= 2.7.0, you can skip this; builds are reproducible by default.</li>
-      <li>Run <code>export SOURCE_DATE_EPOCH=$EPOCHSECONDS &amp;&amp; echo $SOURCE_DATE_EPOCH</code>
+    <li>Run <code>git pull origin $GIT_TRUNK_BRANCH_NAME</code> to ensure latest trunk code</li>
+    <li>Optional for older Bundler (&lt; 2.7.0): Set <code>SOURCE_DATE_EPOCH</code> so <code>rake build</code> and <code>rake release</code> use the same timestamp and generate the same checksums
+      <ul>
+        <li>If your Bundler is &gt;= 2.7.0, you can skip this; builds are reproducible by default.</li>
+        <li>Run <code>export SOURCE_DATE_EPOCH=$EPOCHSECONDS &amp;&amp; echo $SOURCE_DATE_EPOCH</code>
 </li>
-      <li>If the echo above has no output, then it didn’t work.</li>
-      <li>Note: <code>zsh/datetime</code> module is needed, if running <code>zsh</code>.</li>
-      <li>In older versions of <code>bash</code> you can use <code>date +%s</code> instead, i.e. <code>export SOURCE_DATE_EPOCH=$(date +%s) &amp;&amp; echo $SOURCE_DATE_EPOCH</code>
+        <li>If the echo above has no output, then it didn’t work.</li>
+        <li>Note: <code>zsh/datetime</code> module is needed, if running <code>zsh</code>.</li>
+        <li>In older versions of <code>bash</code> you can use <code>date +%s</code> instead, i.e. <code>export SOURCE_DATE_EPOCH=$(date +%s) &amp;&amp; echo $SOURCE_DATE_EPOCH</code>
 </li>
-    </ul>
-  </li>
-  <li>Run <code>bundle exec rake build</code>
+      </ul>
+    </li>
+    <li>Run <code>bundle exec rake build</code>
 </li>
-  <li>Run <code>bin/gem_checksums</code> (more context <a href="https://github.com/rubygems/rubygems/pull/6022">1</a>, <a href="https://github.com/rubygems/guides/pull/325">2</a>)<br>
-to create SHA-256 and SHA-512 checksums. This functionality is provided by the <code>stone_checksums</code><br>
+    <li>Run <code>bin/gem_checksums</code> (more context <a href="https://github.com/rubygems/rubygems/pull/6022">1</a>, <a href="https://github.com/rubygems/guides/pull/325">2</a>)
+to create SHA-256 and SHA-512 checksums. This functionality is provided by the <code>stone_checksums</code>
 <a href="https://github.com/galtzo-floss/stone_checksums">gem</a>.
-    <ul>
-      <li>The script automatically commits but does not push the checksums</li>
-    </ul>
-  </li>
-  <li>Sanity check the SHA256, comparing with the output from the <code>bin/gem_checksums</code> command:
-    <ul>
-      <li><code>sha256sum pkg/&lt;gem name&gt;-&lt;version&gt;.gem</code></li>
-    </ul>
-  </li>
-  <li>Run <code>bundle exec rake release</code> which will create a git tag for the version,<br>
+      <ul>
+        <li>The script automatically commits but does not push the checksums</li>
+      </ul>
+    </li>
+    <li>Sanity check the SHA256, comparing with the output from the <code>bin/gem_checksums</code> command:
+      <ul>
+        <li><code>sha256sum pkg/&lt;gem name&gt;-&lt;version&gt;.gem</code></li>
+      </ul>
+    </li>
+    <li>Run <code>bundle exec rake release</code> which will create a git tag for the version,
 push git commits and tags, and push the <code>.gem</code> file to the gem host configured in the gemspec.</li>
-</ol>
+  </ol>
+
+</details>
+
+<p>The automated <code>kettle-release</code> flow runs the build and release tasks with a<br>
+temporary <code>BUNDLE_LOCKFILE</code>. Bundler can rewrite a tracked lockfile while<br>
+reconciling the host platform even after the release lockfile has been<br>
+normalized with <code>bundle lock --add-platform</code>; that rewrite trips the clean-tree<br>
+guard in <code>bundler/gem_tasks</code>. The disposable lockfile preserves the committed<br>
+release inputs while allowing Bundler’s runtime reconciliation. Do not replace<br>
+this with <code>BUNDLE_FROZEN=true</code>: frozen mode fails when Bundler needs that<br>
+reconciliation.</p>
 
 </div></div>
 
-      <div id="footer">
+        <div id="footer">
   Generated on Mon Jul 13 22:03:11 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
   0.9.44 (ruby-4.0.5).
 </div>
 
+      </div>
     </div>
   </body>
 </html>

@@ -3,10 +3,23 @@
   <head>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta charset="utf-8">
+    <meta name="color-scheme" content="light dark">
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theme");
+          if (t === "light" || t === "dark") {
+            document.documentElement.setAttribute("data-theme", t);
+          }
+        } catch (e) {}
+      })();
+    </script>
     
       <link rel="stylesheet" href="css/full_list.css" type="text/css" media="screen">
     
       <link rel="stylesheet" href="css/common.css" type="text/css" media="screen">
+    
+      <link rel="stylesheet" href="css/yard_galtzo.css" type="text/css" media="screen">
     
 
     
@@ -14,11 +27,13 @@
     
       <script type="text/javascript" charset="utf-8" src="js/full_list.js"></script>
     
+      <script type="text/javascript" charset="utf-8" src="js/yard_galtzo.js"></script>
+    
 
     <title>Method List</title>
     <base id="base_target" target="_parent">
   </head>
-  <body>
+  <body class="yard-galtzo-list">
     <div id="content">
       <div class="fixed_header">
         <h1 id="full_list_header">Method List</h1>

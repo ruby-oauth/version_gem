@@ -1,5 +1,5 @@
 {
-  "README.md:2200733618": [
+  "README.md:2672171544": [
     [241, 1, 29, "Lint/MisplacedMagicComment: The `frozen_string_literal` magic comment is ignored after any code.", 92395550]
   ]
 }
