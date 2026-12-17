@@ -27,8 +27,12 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 5 project files since the last release:
-  - dependencies (5)
+- [kc] kettle-jem/template: updated 15 project files since the last release:
+  - code and tests (1)
+  - dependencies (8)
+  - documentation (1)
+  - other (3)
+  - workflows (2)
 
 - kettle-jem-template-20261216-002 - Duel performance regression guards are now enabled by default for `full`-profile gems (opt out with `workflows.duel: false`), seeding a starter `duel/boot_duel.rb` (`duel_process` using `code:` for Duel 0.4.0+) when no `duel/**/*_duel.rb` benchmarks exist yet; existing projects with custom `duel_process` benchmarks should rename `ruby:` to `code:` for Duel 0.4.0.
 
