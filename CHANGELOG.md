@@ -20,6 +20,25 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
+### Changed
+
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [1.1.19] - 2026-12-17
+
+- TAG: [v1.1.19][1.1.19t]
+- COVERAGE: 100.00% -- 120/120 lines in 8 files
+- BRANCH COVERAGE: 100.00% -- 6/6 branches in 8 files
+- 92.59% documented
+
+### Added
+
 - kettle-jem-template-20261025-001 - Duel performance regression guards: the
   Perf workflow compares each pull request, each push to main, and, on a
   schedule, the last release, and `rake duel` compares local changes, with
@@ -36,18 +55,12 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - kettle-jem-template-20261216-002 - Duel performance regression guards are now enabled by default for `full`-profile gems (opt out with `workflows.duel: false`), seeding a starter `duel/boot_duel.rb` (`duel_process` using `code:` for Duel 0.4.0+) when no `duel/**/*_duel.rb` benchmarks exist yet; existing projects with custom `duel_process` benchmarks should rename `ruby:` to `code:` for Duel 0.4.0.
 
-### Deprecated
-
-### Removed
-
 ### Fixed
 
 - kettle-jem-template-20261210-001 - Updated `.github/workflows/perf.yml` to pass HEAD's exact version-file Ruby (`steps.baseline.outputs.head_ruby`) to `setup-ruby-flash`, preventing Duel `c.ruby = :version_file` mismatches from floating minor caches or `mise.toml` task lines.
 
 - kettle-jem-template-20261216-001 - `README.md` templating removes a stale duplicate `## 🦷 FLOSS Funding` section (with its dangling `OPENCOLLECTIVE-ORGANIZATIONS:END` marker and duplicate `[kettle-readme-backers]` reference) left by kettle-jem 8.0.0, and separates headings glued to a closing HTML tag so they are recognized.
 - kettle-jem-template-20261217-001 - Copyright notices (`LICENSE.md` and related files) collapse author name aliases from kettle-jem's packaged defaults even when this project's `.structuredmerge/kettle-jem.yml` predates them, removing duplicate holder lines for the same person.
-
-### Security
 
 ## [1.1.18] - 2026-12-16
 
@@ -597,7 +610,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Initial release, with basic version parsing API (@pboling)
 
-[Unreleased]: https://github.com/ruby-oauth/version_gem/compare/v1.1.18...HEAD
+[Unreleased]: https://github.com/ruby-oauth/version_gem/compare/v1.1.19...HEAD
+[1.1.19]: https://github.com/ruby-oauth/version_gem/compare/v1.1.18...v1.1.19
+[1.1.19t]: https://github.com/ruby-oauth/version_gem/releases/tag/v1.1.19
 [1.1.18]: https://github.com/ruby-oauth/version_gem/compare/v1.1.17...v1.1.18
 [1.1.18t]: https://github.com/ruby-oauth/version_gem/releases/tag/v1.1.18
 [1.1.17]: https://github.com/ruby-oauth/version_gem/compare/v1.1.16...v1.1.17
